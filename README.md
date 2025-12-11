@@ -94,4 +94,4 @@ ascii-art/
     └── thinkertoy.txt        # Thinkertoy style font 
 Notes
 Only standard Go packages are used.
-The project helps to practice working with the file system, strings, and arrays in Go.
+The project helps to practice working with the file system, strings, and arrays in Go.# sci-art
